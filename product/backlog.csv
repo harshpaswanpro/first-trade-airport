@@ -1,0 +1,10 @@
+Issue Type,Summary,Priority,Story Points,Epic,Acceptance Criteria
+Story,Say on the home screen that charges took the balance below zero,High,3,Charges you can see coming,Given a balance below zero caused only by charges; when home opens; then one line gives the number of charges and a link to the reason
+Story,Explain the negative balance in plain words,High,5,Charges you can see coming,Given two yearly fees; when the reason opens; then it shows what was charged with both dates and each amount including GST and the total matches the ledger
+Story,Warn before the yearly account fee,High,5,Charges you can see coming,Given a fee due in 30 days; when the day comes; then the customer gets the amount and the date; and again at 7 days and 1 day
+Story,Show the full cost before a pledge is confirmed,High,3,Charges you can see coming,Given shares of 10 companies; when the customer reaches the confirm screen; then it shows Rs 236 including GST before the yes button
+Story,Offer a check for the basic demat account,Medium,5,Charges you can see coming,Given holdings up to Rs 4 lakh; when the reason screen opens; then it offers a check and does not promise the result
+Task,Record the four events in the tracking plan,High,2,Measurement,Given a full visit; when it ends; then the funnel query counts it once and no personal detail is stored
+Task,Set up the half and half split,High,3,Measurement,Given the same customer on two days; when they open the app; then they see the same version both times
+Spike,Count accounts that are negative only because of fees,High,2,Measurement,A number and a query that another analyst can rerun
+Story,Give a clear way to close an unused account,Low,5,Charges you can see coming,Given no holdings and no dues; when the customer asks to close; then every step and its waiting time is shown first
