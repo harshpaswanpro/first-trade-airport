@@ -1,0 +1,18 @@
+# Every number here is a choice. Change it and run "gatecheck report".
+opportunities:
+  # impact 1 to 5: how much a fix would help one person who has this problem
+  # confidence 0 to 1: how sure I am that a product change fixes it
+  # effort: weeks for a small team. All three are my guesses, not Upstox figures.
+  surprise: {name: Surprise charges, impact: 4, confidence: 0.8, effort: 4}
+  failures: {name: App fails mid-trade, impact: 5, confidence: 0.5, effort: 12}
+  redesign: {name: Confusing redesign, impact: 3, confidence: 0.5, effort: 8}
+  charges: {name: High charges, impact: 3, confidence: 0.2, effort: 6}
+  gaps: {name: Missing data or tools, impact: 2, confidence: 0.6, effort: 6}
+  money: {name: Slow money, impact: 4, confidence: 0.4, effort: 8}
+  referral: {name: Referral reward, impact: 2, confidence: 0.7, effort: 4}
+  support: {name: Support out of reach, impact: 4, confidence: 0.5, effort: 8}
+  account: {name: Stuck account, impact: 4, confidence: 0.5, effort: 6}
+  popups: {name: Pop-ups and spam, impact: 3, confidence: 0.8, effort: 2}
+robustness: {draws: 5000, spread: 0.5, seed: 7}
+experiment: {baseline: 0.20, target: 0.15, alpha: 0.05, power: 0.8, users_per_day: 200, peek_days: 14}
+fees: {yearly: 300, gst: 0.18, pledge: 20}   # rupees, from Upstox's charges page, 25 December 2026
