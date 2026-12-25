@@ -1,0 +1,241 @@
+{
+ "first": "2026-10-15",
+ "last": "2026-12-24",
+ "reviews": 853,
+ "unhappy": 327,
+ "no_reason": 59,
+ "praise": 17,
+ "with_reason": 251,
+ "topics": [
+  {
+   "topic": "failures",
+   "reviews": 54,
+   "without_outage_day": 42,
+   "leaving": 1,
+   "unused": 0,
+   "wrote_before": 0
+  },
+  {
+   "topic": "redesign",
+   "reviews": 39,
+   "without_outage_day": 36,
+   "leaving": 5,
+   "unused": 0,
+   "wrote_before": 2
+  },
+  {
+   "topic": "charges",
+   "reviews": 33,
+   "without_outage_day": 33,
+   "leaving": 11,
+   "unused": 0,
+   "wrote_before": 0
+  },
+  {
+   "topic": "surprise",
+   "reviews": 31,
+   "without_outage_day": 29,
+   "leaving": 3,
+   "unused": 8,
+   "wrote_before": 3
+  },
+  {
+   "topic": "gaps",
+   "reviews": 25,
+   "without_outage_day": 24,
+   "leaving": 2,
+   "unused": 0,
+   "wrote_before": 3
+  },
+  {
+   "topic": "money",
+   "reviews": 23,
+   "without_outage_day": 22,
+   "leaving": 5,
+   "unused": 0,
+   "wrote_before": 5
+  },
+  {
+   "topic": "referral",
+   "reviews": 13,
+   "without_outage_day": 13,
+   "leaving": 1,
+   "unused": 0,
+   "wrote_before": 4
+  },
+  {
+   "topic": "support",
+   "reviews": 12,
+   "without_outage_day": 12,
+   "leaving": 0,
+   "unused": 0,
+   "wrote_before": 2
+  },
+  {
+   "topic": "account",
+   "reviews": 11,
+   "without_outage_day": 11,
+   "leaving": 1,
+   "unused": 0,
+   "wrote_before": 3
+  },
+  {
+   "topic": "popups",
+   "reviews": 10,
+   "without_outage_day": 10,
+   "leaving": 0,
+   "unused": 0,
+   "wrote_before": 0
+  }
+ ],
+ "replies": [
+  {
+   "surprise": false,
+   "reviews": 220,
+   "replied": 207,
+   "sent_to_ledger": 3,
+   "sent_to_narration": 0,
+   "asked_for_details": 167
+  },
+  {
+   "surprise": true,
+   "reviews": 31,
+   "replied": 31,
+   "sent_to_ledger": 18,
+   "sent_to_narration": 10,
+   "asked_for_details": 16
+  }
+ ],
+ "spikes": [
+  {
+   "day": "2026-10-28",
+   "one": 20,
+   "reviews": 33,
+   "usual": 3.0
+  }
+ ],
+ "board": [
+  {
+   "topic": "surprise",
+   "name": "Surprise charges",
+   "reviews": 31,
+   "score": 24.8
+  },
+  {
+   "topic": "popups",
+   "name": "Pop-ups and spam",
+   "reviews": 10,
+   "score": 12.0
+  },
+  {
+   "topic": "failures",
+   "name": "App fails mid-trade",
+   "reviews": 54,
+   "score": 11.25
+  },
+  {
+   "topic": "redesign",
+   "name": "Confusing redesign",
+   "reviews": 39,
+   "score": 7.31
+  },
+  {
+   "topic": "gaps",
+   "name": "Missing data or tools",
+   "reviews": 25,
+   "score": 5.0
+  },
+  {
+   "topic": "money",
+   "name": "Slow money",
+   "reviews": 23,
+   "score": 4.6
+  },
+  {
+   "topic": "referral",
+   "name": "Referral reward",
+   "reviews": 13,
+   "score": 4.55
+  },
+  {
+   "topic": "account",
+   "name": "Stuck account",
+   "reviews": 11,
+   "score": 3.67
+  },
+  {
+   "topic": "charges",
+   "name": "High charges",
+   "reviews": 33,
+   "score": 3.3
+  },
+  {
+   "topic": "support",
+   "name": "Support out of reach",
+   "reviews": 12,
+   "score": 3.0
+  }
+ ],
+ "board_without_outage": [
+  "surprise",
+  "popups",
+  "failures",
+  "redesign",
+  "gaps",
+  "referral",
+  "money",
+  "account",
+  "charges",
+  "support"
+ ],
+ "draws": 5000,
+ "first_place": {
+  "surprise": 0.715,
+  "failures": 0.111,
+  "redesign": 0.03,
+  "charges": 0.001,
+  "gaps": 0.004,
+  "money": 0.001,
+  "referral": 0.002,
+  "support": 0.0,
+  "account": 0.001,
+  "popups": 0.135
+ },
+ "market": [
+  {
+   "year": "2024-25",
+   "active": 2747330,
+   "complaints": 735,
+   "per_lakh": 26.8,
+   "part_year": false
+  },
+  {
+   "year": "2025-26",
+   "active": 2036413,
+   "complaints": 877,
+   "per_lakh": 43.1,
+   "part_year": false
+  },
+  {
+   "year": "2026-27",
+   "active": 1854285,
+   "complaints": 514,
+   "per_lakh": 27.7,
+   "part_year": true
+  }
+ ],
+ "test": {
+  "baseline": 0.2,
+  "target": 0.15,
+  "alpha": 0.05,
+  "power": 0.8,
+  "users_per_day": 200,
+  "peek_days": 14,
+  "per_group": 906,
+  "days": 10,
+  "peeking": {
+   "daily": 0.2145,
+   "end": 0.046
+  }
+ }
+}
