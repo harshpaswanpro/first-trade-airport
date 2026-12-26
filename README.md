@@ -1,5 +1,7 @@
 # First Trade Airport
 
+> **Why do people open a trading account and never trade?** App failures come up most, but surprise charges are cheaper to fix.
+
 **Why do people open a broking account and never take off?** This project reads what Upstox customers say in public, picks one problem to fix, builds the fix as a working prototype and plans the test that would prove it.
 
 **[Walk through the airport](https://harshpaswanpro.github.io/first-trade-airport/)** (works on a phone too)
@@ -72,3 +74,5 @@ Score = reviews × impact × confidence ÷ weeks of work. Only the review count 
 - [SEBI circular on basic demat accounts](https://taxguru.in/sebi/sebi-circular-bsda-facility-financial-inclusion-ease-investing.html), 28 June 2024
 
 This is an independent student project, built with AI assistance. It is not connected with Upstox.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
